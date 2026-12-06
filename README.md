@@ -1,6 +1,6 @@
 # freenode
 ## 免费节点订阅链接,免费 VPN订阅,每日分享好用的免费科学上网节点
-### 更新时间:   2026-12-05
+### 更新时间:   2026-12-06
 ## [海外社交账号商店](http://shop.tgaaaa.co)  
 
 ### ---专住于海外社交账号的零售批发，包括电报Telegram，小火箭独享账号，苹果各国ID推特Twitter、脸书Facebook、谷歌邮箱Gmail、Instagram、海外版抖音TikTok等账号的零售
