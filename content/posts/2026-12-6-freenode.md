@@ -1,6 +1,6 @@
 ---
 title: 12月6日 2026年最新高速SSR/V2ray/Clash/Shadowrocket免费节点订阅链接
-date: 2026-12-06
+date:  2026-12-06
 weight: #1
 tags: [Clash,iOS,Quantumult,Quantumult X,Shadowrocket,SSR,v2ray,节点,苹果,小火箭,订阅链,高速免费节点,V2ray,clash,ss,ssr,trojan,vmess,免费节点,翻墙必备,免费节点,科学上网]
 description:  2026年12月6日免费节点,clash节点,v2ray节点,每日更新,SSR,Shadowrocket,免费节点,高速机场推荐
@@ -9,7 +9,7 @@ top: #1
 ---
 
 
-## 2026年12月6日公益免费节点 最高速度：12.0M/S 节点区域：美国、欧洲、香港、台湾、日本、韩国、新加坡、中东、非洲、南美等
+## 2026年12月6日公益免费节点 最高速度：12.7M/S 节点区域：美国、欧洲、香港、台湾、日本、韩国、新加坡、中东、非洲、南美等
 
 #### 关注<span style="color: #ff0000;"><a style="color: #ff0000;" href="https://t.me/clashjd">「TG频道</a>」</span>可第一时间获得节点更新消息，还可解锁神秘高速节点！!!!
 
@@ -111,15 +111,15 @@ top: #1
 
 ### Clash订阅链接
 
-- https://sfdr.zaixianyouxi.dpdns.org/uploads/2026/9/20261206.yaml
+- https://sfdr.zaixianyouxi.dpdns.org/uploads/2026/12/20261206.yaml
 -
 
 ### V2ray订阅链接
 
-- https://sfdr.zaixianyouxi.dpdns.org/uploads/2026/9/20261206.txt
+- https://sfdr.zaixianyouxi.dpdns.org/uploads/2026/12/20261206.txt
 - 
 ### Sing-box订阅链接
 
-- https://sfdr.zaixianyouxi.dpdns.org/uploads/2026/4/20261206.json
+- https://sfdr.zaixianyouxi.dpdns.org/uploads/2026/12/20261206.json
 
 ___________________________________________
