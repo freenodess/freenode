@@ -25,7 +25,7 @@ pagination:
 
 languages:
   en:
-    languageName: "首页"
+    label: "首页"
     weight: 1
     taxonomies:
       category: categories
@@ -48,7 +48,7 @@ languages:
         - name: "88云加速"
           url: https://www.8891888.xyz/#/register?code=n4KLfZJb
   fr:
-    languageName: "科学上网"
+    label: "科学上网"
     weight: 2
     title: 科学上网机场
     taxonomies:
