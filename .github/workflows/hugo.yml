@@ -27,7 +27,7 @@ jobs:
       - name: Setup Hugo
         uses: peaceiris/actions-hugo@v3
         with:
-          hugo-version: 'latest'
+          hugo-version: '0.173.0'
           extended: true
 
       # 兜底：手动创建目录并克隆到正确位置，同时初始化 Hugo 模块
